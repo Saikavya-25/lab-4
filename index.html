@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEasy - E-Commerce Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #2874f0;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .search {
+            width: 45%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .cart {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px #ccc;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2874f0;
+        }
+
+        /* BANNER */
+        .banner {
+            margin: 25px auto;
+            width: 90%;
+            padding: 60px 30px;
+            text-align: center;
+            background-color: #dbeafe;
+            border-radius: 10px;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+            color: #1e40af;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .shop-button {
+            background-color: #2874f0;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .shop-button:hover {
+            background-color: #1557c0;
+        }
+
+        /* CATEGORIES */
+        .section-title {
+            text-align: center;
+            margin: 30px 0 20px;
+            color: #222;
+        }
+
+        .categories {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            background-color: white;
+            width: 180px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .category .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .category h3 {
+            color: #2874f0;
+        }
+
+        /* PRODUCTS */
+        .products {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .product {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product-image {
+            height: 150px;
+            background-color: #eef2ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 65px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .product h3 {
+            margin-bottom: 8px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        .buy-button {
+            background-color: #ff9f00;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy-button:hover {
+            background-color: #e68a00;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            background-color: #172337;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .search {
+                width: 90%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .banner h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">ShopEasy</div>
+
+        <input type="text" class="search"
+            placeholder="Search for products...">
+
+        <div class="cart">🛒 Cart</div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- BANNER -->
+    <section class="banner">
+        <h1>Big Shopping Sale!</h1>
+
+        <p>
+            Discover amazing products at exciting prices.
+            Shop your favourite products today.
+        </p>
+
+        <button class="shop-button">
+            Shop Now
+        </button>
+    </section>
+
+    <!-- CATEGORIES -->
+    <h2 class="section-title" id="categories">
+        Shop by Category
+    </h2>
+
+    <section class="categories">
+
+        <div class="category">
+            <div class="icon">👕</div>
+            <h3>Fashion</h3>
+            <p>Trendy Clothes</p>
+        </div>
+
+        <div class="category">
+            <div class="icon">📱</div>
+            <h3>Electronics</h3>
+            <p>Latest Gadgets</p>
+        </div>
+
+        <div class="category">
+            <div class="icon">👟</div>
+            <h3>Footwear</h3>
+            <p>Stylish Shoes</p>
+        </div>
+
+        <div class="category">
+            <div class="icon">🏠</div>
+            <h3>Home</h3>
+            <p>Home Products</p>
+        </div>
+
+    </section>
+
+    <!-- PRODUCTS -->
+    <h2 class="section-title" id="products">
+        Featured Products
+    </h2>
+
+    <section class="products">
+
+        <div class="product">
+            <div class="product-image">📱</div>
+            <h3>Smartphone</h3>
+            <p>Latest Android Smartphone</p>
+            <div class="price">₹15,999</div>
+            <button class="buy-button">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">🎧</div>
+            <h3>Wireless Headphones</h3>
+            <p>High Quality Sound</p>
+            <div class="price">₹1,999</div>
+            <button class="buy-button">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">⌚</div>
+            <h3>Smart Watch</h3>
+            <p>Fitness and Smart Features</p>
+            <div class="price">₹2,499</div>
+            <button class="buy-button">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">👟</div>
+            <h3>Running Shoes</h3>
+            <p>Comfortable Sports Shoes</p>
+            <div class="price">₹1,499</div>
+            <button class="buy-button">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <!-- OFFERS -->
+    <h2 class="section-title" id="offers">
+        Special Offers
+    </h2>
+
+    <section class="banner">
+        <h1>Up to 50% OFF</h1>
+
+        <p>
+            Grab the best deals before the offer ends!
+        </p>
+
+        <button class="shop-button">
+            View Offers
+        </button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <h2>ShopEasy</h2>
+
+        <p>Your one-stop destination for online shopping.</p>
+
+        <p>Email: support@shopeasy.com</p>
+
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
